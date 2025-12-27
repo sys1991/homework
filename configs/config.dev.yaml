@@ -1,0 +1,10 @@
+app:
+  name: "go-web-dev"
+  port: 8080
+  env: "dev"
+
+mysql:
+  dsn: "root:root@tcp(127.0.0.1:3306)/test_db?charset=utf8mb4&parseTime=True&loc=Local"
+
+log:
+  level: "debug"
